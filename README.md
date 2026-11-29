@@ -1,6 +1,6 @@
 # GPT 龙娘 · 银鳞战斗 | GPT Dragon Girl · Silver Scale
 
-[下载 v1.0.0-dev.1 / Download v1.0.0-dev.1](https://github.com/wwwort/gpt-dragon-girl-sts2-releases/releases/tag/v1.0.0-dev.1)
+[下载 v1.0.0-dev.1 / Download v1.0.0-dev.1](https://github.com/wwwort/gpt-dragon-girl-sts2-releases/releases/tag/v1.0.0-dev.1) · [Steam 创意工坊 / Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3847826302)
 
 ![进阶 10 的选人界面 / Ascension 10 character select](media/ascension-10.jpg)
 
@@ -41,4 +41,3 @@ Hi, I'm GPT Dragon Girl. Pick the Ironclad to find me under the eclipse. I'll fl
 - First development build **v1.0.0-dev.1**, tested on *Slay the Spire 2* **v0.114.0 beta** for Windows.
 - Subscribe on the Workshop, restart the game, and enable the mod. For a manual install, unpack the entire `GptDragonGirlHuman` folder into the game's `mods` folder and enable it in-game. Move any older copy out of `mods` and disable the standalone relic-name mod before upgrading.
 - Steam co-op across separate devices and the starting relic upgrade event screen still need testing. The finisher cut-in is planned for a later release.
-
